@@ -18,7 +18,7 @@
 
 ## 🛠️ Technologies & Tools
 
-<p align="center">   \<img src="[https://skillicons.dev/icons?i=aws,linux,ubuntu,python,bash,docker,git,github,mysql,vscode&perline=5](https://skillicons.dev/icons?i=aws,linux,ubuntu,python,bash,docker,git,github,mysql,vscode\&perline=5)" /> </p>
+<p align="center">   <img src="[https://skillicons.dev/icons?i=aws,linux,ubuntu,python,bash,docker,git,github,mysql,vscode&perline=5](https://skillicons.dev/icons?i=aws,linux,ubuntu,python,bash,docker,git,github,mysql,vscode\&perline=5)" /> </p>
 
 ## ☁️ Cloud & DevOps Journey
 
