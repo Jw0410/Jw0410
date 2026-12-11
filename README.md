@@ -2,7 +2,7 @@
 
 ### ☁️ Aspiring Cloud & DevOps Engineer | Linux | AWS | Python | Automation
 
-<p align="center">   <img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=700&lines=Welcome+to+my+GitHub+Profile!;Exploring+Cloud+Computing+%E2%98%81%EF%B8%8F;Building+with+Linux+and+AWS;Python+%7C+Automation+%7C+DevOps;Learn.+Build.+Test.+Deploy](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=23\&duration=3000\&pause=1000\&color=00D9FF\&center=true\&vCenter=true\&width=700\&lines=Welcome+to+my+GitHub+Profile!;Exploring+Cloud+Computing+%E2%98%81%EF%B8%8F;Building+with+Linux+and+AWS;Python+%7C+Automation+%7C+DevOps;Learn.+Build.+Test.+Deploy)." alt="Typing SVG" /> </p>
+<p align="center">     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=23&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=700&lines=Welcome+to+my+GitHub+Profile;Cloud+Computing+%7C+AWS;Linux+%7C+Python+%7C+DevOps;Learn+Build+Test+Deploy" alt="Typing animation" /> </p>
 
 <p align="center">   <img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:00D9FF&height=180&section=header&text=Cloud%20%7C%20Code%20%7C%20Automation&fontSize=28&fontColor=ffffff&animation=fadeIn&fontAlignY=38](https://capsule-render.vercel.app/api?type=waving\&color=0:0F2027,50:203A43,100:00D9FF\&height=180\&section=header\&text=Cloud%20%7C%20Code%20%7C%20Automation\&fontSize=28\&fontColor=ffffff\&animation=fadeIn\&fontAlignY=38)" width="100%" /> </p>
 
